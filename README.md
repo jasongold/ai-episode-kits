@@ -6,9 +6,9 @@
 
 Prompts, one-pagers and templates that go with my videos on putting AI to work securely, from small businesses to large enterprises. Each episode has its own folder, so you can take what you need and start the same day.
 
-| Episode | Kit |
-|---|---|
-| 1. Give every AI a badge | [episode-1](episode-1/) |
+| Episode | Kit | Video |
+|---|---|---|
+| 1. Give every AI a badge | [episode-1](episode-1/) | [Watch](https://youtu.be/nUETGWD4Nbk) |
 
 Watch the series on [YouTube](https://www.youtube.com/@jasongoldfeder). More at [jasongoldfeder.com](https://jasongoldfeder.com), and you can find me on [LinkedIn](https://www.linkedin.com/in/jasongoldfeder) or email [contact@jasongoldfeder.com](mailto:contact@jasongoldfeder.com).
 

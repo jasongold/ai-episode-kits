@@ -2,7 +2,7 @@
 
 # Give every AI a badge: Episode 1 kit
 
-*By Jason Goldfeder.* Free downloads for **Episode 1: Give every AI a badge**. Watch it on [YouTube](https://www.youtube.com/@jasongoldfeder).
+*By Jason Goldfeder.* Free downloads for **Episode 1: Give every AI a badge**. [Watch Episode 1 on YouTube](https://youtu.be/nUETGWD4Nbk).
 
 | Download | What it is |
 |---|---|
