@@ -6,11 +6,11 @@
 
 | Download | What it is |
 |---|---|
-| [The seven badge rules (PDF)](seven-badge-rules.pdf) · [text](seven-badge-rules.md) | The seven badge rules on one page, with the three numbers to keep. |
-| [Doors and modes (PDF)](doors-and-modes.pdf) · [text](doors-and-modes.md) | One-way and two-way doors, the two-by-two, and the three modes. |
-| [Badge your AI prompt (PDF)](badge-your-ai-prompt.pdf) · [copy-paste text](badge-your-ai-prompt.md) | A copy-paste prompt that interviews you and builds your badge list. |
+| [The seven badge rules (PDF)](seven-badge-rules.pdf) | The seven badge rules on one page, with the three numbers to keep. |
+| [Doors and modes (PDF)](doors-and-modes.pdf) | One-way and two-way doors, the two-by-two, and the three modes. |
+| [Badge your AI prompt (PDF)](badge-your-ai-prompt.pdf) | A copy-paste prompt that interviews you and builds your badge list. |
 | [Badge list template (CSV)](badge-list-template.csv) · [worked example (PDF)](badge-list-example.pdf) | A badge list to open in Excel or Google Sheets, with one worked example. |
-| [Sources (PDF)](sources.pdf) · [full links](sources.md) | Every number and case study in the episode, with links. |
+| [Sources (PDF)](sources.pdf) | Every number and case study in the episode, with links. |
 
 **Start here:** run the prompt, put the result in the template, and time how long it takes to turn one AI tool off.
 
